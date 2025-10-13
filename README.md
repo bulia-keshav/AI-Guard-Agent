@@ -1,4 +1,4 @@
-# AI Room Guard - Assignment 2
+# AI Guard Agent
 
 An intelligent security system that combines speech recognition, face recognition, and AI-powered escalating dialogue to monitor and respond to intruders in real-time.
 
@@ -187,7 +187,7 @@ assignment-2/
 ├── script.ipynb              # Main Jupyter notebook with all code
 ├── README.md                 # This file
 ├── .env                      # API keys (create this)
-├── trusted_faces/            # Trusted user database (auto-created)
+└── trusted_faces/            # Trusted user database (auto-created)
     ├── User1.jpg
     ├── User2.jpg
     └── trusted_users_db.pkl
@@ -262,3 +262,4 @@ run_integrated_guard_system(
 7. **5 Seconds Pass**: Level 1 Warning 2
 8. **5 Seconds Pass**: Escalates to Level 2 Warning 1
 9. **Continues...**: L2W2 → L3W1 → L3W2 → System Terminates
+
