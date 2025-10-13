@@ -53,7 +53,7 @@ An intelligent security system that combines speech recognition, face recognitio
 
 ### 1. Clone or Download
 ```bash
-cd "c:\Users\Om\IIT Bombay\EE 782\assignment-2"
+git clone https://github.com/theomkulpe/ai-guard-agent.git
 ```
 
 ### 2. Install Dependencies
@@ -188,10 +188,9 @@ assignment-2/
 ├── README.md                 # This file
 ├── .env                      # API keys (create this)
 ├── trusted_faces/            # Trusted user database (auto-created)
-│   ├── User1.jpg
-│   ├── User2.jpg
-│   └── trusted_users_db.pkl
-└── diagrams/                 # System architecture diagrams (optional)
+    ├── User1.jpg
+    ├── User2.jpg
+    └── trusted_users_db.pkl
 ```
 
 ## 🎓 Technical Details
@@ -263,36 +262,3 @@ run_integrated_guard_system(
 7. **5 Seconds Pass**: Level 1 Warning 2
 8. **5 Seconds Pass**: Escalates to Level 2 Warning 1
 9. **Continues...**: L2W2 → L3W1 → L3W2 → System Terminates
-
-## 🤝 Contributing
-
-This is an academic project for IIT Bombay EE 782. 
-
-## 📄 License
-
-Educational use only - IIT Bombay Assignment 2
-
-## 👨‍💻 Author
-
-**Om**  
-IIT Bombay - EE 782  
-October 2025
-
-## 🙏 Acknowledgments
-
-- **DeepFace**: Face recognition framework
-- **Groq**: Fast LLM inference API
-- **Google**: Speech Recognition & TTS APIs
-- **OpenCV**: Computer vision library
-
----
-
-## 📞 Support
-
-For issues or questions about this assignment:
-1. Review the Troubleshooting section above
-2. Check that all cells 1-19 have been executed
-3. Verify all dependencies are installed
-4. Ensure API keys are configured correctly
-
-**Note**: This system is for educational purposes and demonstration only. For production security systems, additional hardening and testing would be required.
